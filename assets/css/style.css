@@ -1,0 +1,239 @@
+/* =========================================
+   LAUNDRY BARU - STYLE UTAMA
+   ========================================= */
+ 
+/* 1. Warna-warna utama (diubah di sini, berlaku ke semua halaman) */
+:root {
+    --primary: #2563eb;        /* biru utama */
+    --primary-soft: #e0ebff;   /* biru muda */
+    --sidebar-bg: #0f1e3d;     /* biru gelap sidebar */
+    --sidebar-text: #a9b8d6;
+    --bg: #f3f6fb;             /* latar halaman */
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e5eaf2;
+}
+ 
+/* 2. Pengaturan dasar */
+body {
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+}
+ 
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+ 
+/* 3. Sidebar */
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    background: var(--sidebar-bg);
+    color: #fff;
+    padding: 24px 16px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+ 
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 16px;
+}
+ 
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--primary);
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+ 
+.brand-name { font-weight: 700; font-size: 17px; }
+.brand-sub  { font-size: 12px; color: var(--sidebar-text); }
+ 
+.nav-label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6b7fa6;
+    padding: 16px 12px 6px;
+}
+ 
+.nav-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    margin-bottom: 4px;
+    border-radius: 10px;
+    color: var(--sidebar-text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+ 
+.nav-menu a i { font-size: 17px; }
+ 
+.nav-menu a:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+}
+ 
+.nav-menu a.active {
+    background: var(--primary);
+    color: #fff;
+}
+ 
+/* 4. Area konten */
+.main {
+    flex: 1;
+    padding: 28px 32px;
+    min-width: 0;
+}
+ 
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+ 
+.page-title { font-size: 26px; font-weight: 700; margin: 0; }
+.page-sub   { color: var(--muted); margin: 4px 0 0; font-size: 14px; }
+ 
+.admin-chip {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+ 
+/* 5. Kartu sapaan */
+.welcome-card {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    border-radius: 18px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+ 
+.welcome-card h2 { font-size: 22px; font-weight: 700; margin: 0 0 6px; }
+.welcome-card p  { margin: 0; opacity: 0.85; }
+.welcome-icon    { font-size: 64px; opacity: 0.25; }
+ 
+/* 6. Kartu statistik */
+.stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+ 
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 30, 61, 0.08);
+}
+ 
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+ 
+.bg-blue   { background: #e0ebff; color: #2563eb; }
+.bg-green  { background: #dcfce7; color: #16a34a; }
+.bg-amber  { background: #fef3c7; color: #d97706; }
+.bg-purple { background: #ede9fe; color: #7c3aed; }
+ 
+.stat-label { color: var(--muted); font-size: 13px; margin: 0 0 2px; }
+.stat-value { font-size: 26px; font-weight: 700; margin: 0; }
+ 
+/* 7. Panel ringkasan */
+.panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    height: 100%;
+}
+ 
+.panel-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+ 
+.panel-empty { color: var(--muted); font-size: 14px; margin: 0; }
+ 
+/* 8. Layar kecil (HP / tablet): sidebar pindah ke atas */
+@media (max-width: 768px) {
+    .app { flex-direction: column; }
+    .sidebar { width: 100%; height: auto; position: static; }
+    .nav-menu { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-label { width: 100%; padding-top: 8px; }
+    .main { padding: 20px 16px; }
+    .topbar { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .welcome-icon { display: none; }
+}
+ 
+/* =========================================
+   TAMBAHAN LANGKAH 3
+   ========================================= */
+ 
+/* 6. Badge status (warna sama dengan mockup) */
+.badge-status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.st-diterima      { background: #e0ebff; color: #1d4ed8; }
+.st-diproses      { background: #fef3c7; color: #92400e; }
+.st-selesai       { background: #dcfce7; color: #166534; }
+.st-diambil       { background: #e2e8f0; color: #334155; }
+.st-lunas         { background: #dcfce7; color: #166534; }
+.st-uang-muka     { background: #fef3c7; color: #92400e; }
+.st-belum-dibayar { background: #fee2e2; color: #991b1b; }
+ 
+/* 7. Bar progres status pesanan */
+.bar-wrap { height: 8px; background: #eef2f7; border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 8px; border-radius: 999px; }
+ 
+/* 8. Tabel di dalam panel */
+.panel .table { margin: 0; font-size: 14px; }
+.panel .table th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; background: #f8fafc; white-space: nowrap; }
+.panel .table td { vertical-align: middle; white-space: nowrap; }
+ 
+/* 9. Tombol utama */
+.btn-primary { background: var(--primary); border-color: var(--primary); font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; }
+.teks-merah { color: #b91c1c; font-weight: 700; }
+ 

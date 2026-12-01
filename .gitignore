@@ -1,0 +1,11 @@
+# File berisi password database -> JANGAN di-upload
+config/database.php
+
+# File cek/tes sementara (tidak dipakai website)
+cek_pgsql.php
+cek_tabel.php
+
+# File sampah dari Windows / editor
+Thumbs.db
+desktop.ini
+.vscode/
